@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "northwhats"
+version = "0.1.0"
+description = "Compliant WhatsApp Cloud API marketing platform: campaigns, shared inbox, chatbot builder, team roles"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Abu Samet Ibna Haque"}]
+requires-python = ">=3.11"
+[project.scripts]
+northwhats = "northwhats.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
